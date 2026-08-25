@@ -1,4 +1,4 @@
-# 🎬 CINERA — Live Movie Streaming & Admin Control Platform
+# 🎬 CINERA — Live Movie Streaming & Admin Control Platform 
 
 <p align="center">
   <img src="https://img.shields.io/badge/.NET-10.0-blueviolet?style=for-the-badge&logo=.net" alt=".NET 10.0" />
@@ -19,7 +19,7 @@
 ## ✨ المميزات الرئيسية (Core Features)
 
 ### 🔒 نظام الحسابات والمصادقة (Authentication & Authorization)
-- **التسجيل الذكي على خطوتين**: إدخال البيانات الأساسية أولاً، ثم المطالبة برمز التحقق (Verification Code).
+- **التسجيل الذكي على خطوتين**: إدخال البيانات الأساسية أولاً، ثم المطالبة برمز التحقق (Verification Code)
 - **التحقق من البريد الإلكتروني الحقيقي**: إرسال كود تحقق حركي مكون من 6 أرقام للبريد المسجّل بصلاحية 15 دقيقة، وفي نفس الوقت إخطار الإدارة بالتسجيل على إيميلها الخاص.
 - **تأمين البيانات بـ JWT**: تشفير الجلسات وإصدار توكن JWT وتخزينه لحماية مسارات الملف الشخصي ولوحة الإدارة.
 - **تشفير كلمات المرور**: استخدام خوارزمية PBKDF2 المدمجة الآمنة لعمل التشفير والمقارنة (Password Hashing).
